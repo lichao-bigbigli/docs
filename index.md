@@ -10,7 +10,7 @@ hero:
       link: /48-lessons/
     - theme: alt
       text: C++在线IDE
-      link: ide.bigbigli.com/
+      link: https://ide.bigbigli.com/
 features:
   - title: C++ 编程入门
     details: 从零基础开始，系统学习C++编程语言，掌握信息学竞赛必备技能。
